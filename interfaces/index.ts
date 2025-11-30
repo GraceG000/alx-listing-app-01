@@ -24,8 +24,17 @@ export interface Offers {
   occupants: string;
 }
 
+export interface Review {
+  name: string;
+  avatar: string;
+  rating: number[];
+  comment: string;
+}
+
+
 export interface PropertyProps {
   name: string;
+  description?:string; //optional...
   address: Address;
   rating: number;
   category: string[];
@@ -33,4 +42,6 @@ export interface PropertyProps {
   offers: Offers;
   image: string;
   discount?: string;
+  reviews?: Review[]; 
 }
+
